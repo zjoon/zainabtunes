@@ -452,6 +452,13 @@ i {
     background-color: #2a2a2a;
 }
 
+.search input:focus {
+    outline: none;
+    border-color: #ffffff;
+    background-color: #2a2a2a;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.35);
+}
+
 .ri-search-2-line {
     font-size: 27px;
     color: #828282;
@@ -627,6 +634,13 @@ i {
 
 .bts {
     align-items: center;
+}
+
+/* Bade screen par Library hamesha dikhe (JS ka drawer wala left yahan kaam na kare) */
+@media (min-width: 1366px) {
+    .box1 {
+        left: 0 !important;
+    }
 }
 
 /* Add (+) icon sirf 1366 - 1454 px par dikhta tha (original behaviour) */
